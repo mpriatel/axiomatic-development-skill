@@ -1,3 +1,5 @@
+<!-- MIT License | Copyright (c) 2026 Mark Priatel | https://github.com/mpriatel/axiomatic-development-skill -->
+
 # Axiomatic Development — Initialize & Audit Modes
 
 ## Initialize Mode

@@ -3,6 +3,8 @@ name: axiomatic-development
 description: Enforces axiom-driven development by requiring agents to read, cite, and maintain axiom files during all code changes, feature design, and refactors. Use when making any code change, designing features, reviewing architecture, refactoring, initializing axioms for a new codebase, auditing code against axioms, or when the user mentions axioms, design principles, or architectural constraints.
 ---
 
+<!-- MIT License | Copyright (c) 2026 Mark Priatel | https://github.com/mpriatel/axiomatic-development-skill -->
+
 # Axiomatic Development
 
 Axioms are precise, machine-readable architectural constraints stored in `design_docs/axioms/`. They are the primary source of truth for all design decisions. Every code change must be consistent with them.

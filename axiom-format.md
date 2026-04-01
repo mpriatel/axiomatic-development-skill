@@ -1,3 +1,5 @@
+<!-- MIT License | Copyright (c) 2026 Mark Priatel | https://github.com/mpriatel/axiomatic-development-skill -->
+
 # Axiom File Format Specification
 
 This document defines the canonical format for axiom files in `design_docs/axioms/`.
